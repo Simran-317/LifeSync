@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LifeSync | Attendance</title>
+    <link rel="stylesheet" href="css/attendance.css">
+    <script src="libs/chart.min.js"></script>
+</head>
+<body>
+    <button id="backButton">⬅ Back</button>
+
+<!-- ===== FIXED NAVBAR (YOUR CODE) ===== -->
+<nav class="navbar">
+    <div class="nav-left">
+        <span class="app-title">LifeSync</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="planner.html">Planner</a>
+        <a href="habits.html">Habits</a>
+        <a href="focus.html">Focus</a>
+        <a href="settings.html">Settings</a>
+    </div>
+</nav>
+
+<header>
+    <h1>Attendance</h1>
+</header>
+
+<!-- ===== ATTENDANCE CONTENT ===== -->
+<div class="attendance-container">
+
+    <!-- LEFT COLUMN -->
+    <div class="left-column">
+
+        <!-- CALENDAR -->
+        <div class="calendar-card">
+            <h3 id="dayName"></h3>
+            <p id="fullDate"></p>
+            <div class="calendar" id="calendar"></div>
+        </div>
+
+        <!-- SUBJECT CHART -->
+        <div class="chart-card">
+            <h3>Subject-wise Attendance</h3>
+            <canvas id="subjectChart"></canvas>
+        </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right-column">
+
+        <!-- SUBJECT MANAGER -->
+        <div class="table-card">
+            <h3>Manage Subjects</h3>
+            <div class="subject-form">
+                <input type="text" id="subjectInput" placeholder="New subject name">
+                <button id="addSubjectBtn">Add</button>
+            </div>
+            <ul id="subjectList"></ul>
+        </div>
+
+        <!-- ATTENDANCE TABLE -->
+        <div class="table-card">
+            <h3>Mark Attendance</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>P</th>
+                        <th>A</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceBody"></tbody>
+            </table>
+        </div>
+
+        <!-- PIE CHART -->
+        <div class="chart-card small">
+            <h3>Total Attendance</h3>
+            <canvas id="totalChart"></canvas>
+        </div>
+
+    </div>
+</div>
+
+
+<script src="js/attendance.js"></script>
+</body>
+</html>

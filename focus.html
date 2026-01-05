@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Focus | LifeSync</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/focus.css">
+</head>
+<body>
+<!-- Place this at the top of <body> in every HTML page -->
+<button id="backButton">⬅ Back</button>
+<nav class="navbar">
+    <div class="nav-left">
+        <span class="app-title">LifeSync</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="planner.html">Planner</a>
+        <a href="habits.html">Habits</a>
+        <a href="focus.html">Focus</a>
+        <a href="settings.html">Settings</a>
+
+    </div>
+</nav>
+<nav class="topbar">Focus Timer</nav>
+
+<div class="focus-container">
+  <h2 id="timer">25:00</h2>
+
+  <div class="controls">
+    <button onclick="start()">Start</button>
+    <button onclick="pause()">Pause</button>
+    <button onclick="reset()">Reset</button>
+  </div>
+
+  <p>Completed Sessions Today: <span id="todayCount">0</span></p>
+</div>
+
+<script src="js/focus.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LifeSync – Habit Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/habits.css">
+  <script src="libs/chart.min.js"></script>
+</head>
+<body>
+<!-- Place this at the top of <body> in every HTML page -->
+ <button id="backButton">⬅ Back</button>
+ <nav class="navbar">
+    <div class="nav-left">
+        <span class="app-title">LifeSync</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="planner.html">Planner</a>
+        <a href="habits.html">Habits</a>
+        <a href="focus.html">Focus</a>
+        <a href="settings.html">Settings</a>
+
+    </div>
+</nav>
+
+<header class="top-bar">
+  <h2>Habit Tracker</h2>
+  <div class="toggle">
+    <button id="weekBtn" class="active">Week</button>
+    <button id="monthBtn">Month</button>
+   
+  </div>
+</header>
+
+<div class="daily-score">
+  <div id="todayScore">0%</div>
+  <div id="todayStatus">No habits yet</div>
+</div>
+
+<div class="add-habit">
+  <input type="text" id="habitInput" placeholder="New habit name">
+  <button id="addHabitBtn">Add</button>
+</div>
+
+<div class="table-wrapper">
+  <table id="habitTable">
+    <thead>
+      <tr id="dateRow">
+        <th>Habit</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<div class="analytics">
+  <h3>Consistency</h3>
+  <canvas id="progressChart"></canvas>
+</div>
+
+
+<script src="js/habits.js"></script>
+</body>
+</html>

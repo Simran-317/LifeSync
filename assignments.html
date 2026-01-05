@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeSync - Assignments</title>
+    <link rel="stylesheet" href="css/assignments.css">
+</head>
+<body>
+    
+<button id="backButton">⬅ Back</button>
+
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="nav-left">
+        <span class="app-title">LifeSync</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="planner.html">Planner</a>
+        <a href="habits.html">Habits</a>
+        <a href="focus.html">Focus</a>
+        <a href="settings.html">Settings</a>
+
+    </div>
+</nav>
+
+
+
+    <header>
+        <h1>Assignments</h1>
+    </header>
+
+    <main>
+        <section class="add-assignment">
+            <input type="text" id="title" placeholder="Assignment Title" required>
+            <textarea id="description" placeholder="Description"></textarea>
+            <input type="date" id="dueDate">
+            <button id="addBtn">Add Assignment</button>
+        </section>
+
+        <section class="assignment-list">
+            <ul id="assignmentList"></ul>
+        </section>
+    </main>
+
+    <script src="js/assignments.js"></script>
+</body>
+</html>

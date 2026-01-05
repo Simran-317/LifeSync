@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Settings | LifeSync</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Global & Page CSS -->
+  <!-- <link rel="stylesheet" href="css/style.css"> -->
+  <link rel="stylesheet" href="css/settings.css">
+</head>
+<body>
+
+<!-- Back Button -->
+<button id="backButton">⬅ Back</button>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-left">
+    <span class="app-title">LifeSync</span>
+  </div>
+  <div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="planner.html">Planner</a>
+    <a href="habits.html">Habits</a>
+    <a href="focus.html">Focus</a>
+    <a href="settings.html" class="active">Settings</a>
+  </div>
+</nav>
+
+<nav class="topbar">Settings</nav>
+
+<!-- Page Content -->
+<div class="page">
+
+  <!-- THEME -->
+  <div class="settings-card toggle-row">
+    <div class="toggle-info">
+      <h4>Dark Mode</h4>
+      <p>Reduce eye strain</p>
+    </div>
+    <label class="switch">
+      <input type="checkbox" id="themeToggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- NOTIFICATIONS -->
+  <div class="settings-card toggle-row">
+    <div class="toggle-info">
+      <h4>Notifications</h4>
+      <p>Reminders & alerts</p>
+    </div>
+    <label class="switch">
+      <input type="checkbox" id="notifToggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- PROFILE -->
+  <div class="settings-card">
+    <h3>Profile</h3>
+    <input id="profileName" placeholder="Your Name">
+    <input id="profileEmail" placeholder="Email">
+    <button onclick="saveProfile()">Save Profile</button>
+  </div>
+
+  <!-- BACKUP -->
+  <div class="settings-card">
+    <h3>Backup & Restore</h3>
+    <button onclick="backupData()">Backup Data</button>
+    <input type="file" onchange="restoreData(event)">
+  </div>
+
+  <!-- DANGER ZONE -->
+  <div class="settings-card danger-zone">
+    <h3>Danger Zone</h3>
+    <button class="danger" onclick="resetApp()">Reset App</button>
+    <button class="danger" onclick="deleteAccount()">Delete Account</button>
+  </div>
+
+</div>
+
+<script src="js/settings.js"></script>
+</body>
+</html>

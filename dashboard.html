@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LifeSync Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Dashboard CSS -->
+  <link rel="stylesheet" href="css/dashboard.css">
+
+  <!-- IMPORTANT: Chart canvas height fix -->
+  <style>
+    .chart-box {
+      position: relative;
+      height: 300px;
+      width: 100%;
+    }
+
+    canvas {
+      width: 100% !important;
+      height: 100% !important;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<div class="navbar">
+  LifeSync
+</div>
+
+<!-- ================= SIDEBAR ================= -->
+<div class="sidebar">
+  <a href="dashboard.html" class="active">Dashboard</a>
+  <a href="assignments.html">Assignments</a>
+  <a href="attendance.html">Attendance</a>
+  <a href="planner.html">Planner</a>
+  <a href="habits.html">Habits</a>
+  <a href="focus.html">Focus</a>
+  <a href="settings.html">Settings</a>
+</div>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="main-content">
+
+  <h2>Welcome, Simranjeet Kaur 👋</h2>
+
+  <!-- ================= STATS CARDS ================= -->
+  <div class="stats-container"> 
+    <!-- <div class="stat-card">
+      <h4>Attendance</h4>
+      <span id="attendanceValue">0%</span>
+    </div> -->
+
+     <div class="stat-card">
+      <h4>Study Hours</h4>
+      <span id="studyHours">0</span>
+    </div>
+
+    <div class="stat-card">
+      <h4>Habits Streak</h4>
+      <span id="habitStreak">0</span>
+    </div>
+
+    <div class="stat-card">
+      <h4>Tasks Pending</h4>
+      <span id="tasksPending">0</span>
+    </div>
+  </div>
+
+  <!-- ================= CHARTS ================= -->
+   <!-- ================= WEEKLY SUMMARY ================= -->
+<!-- <section class="weekly-summary">
+  <h3>Weekly Summary</h3>
+  <div class="summary-cards">
+    <div class="summary-card">
+      <h4>Total Study Hours</h4>
+      <div class="summary-value" id="weeklyStudyHours">0</div>
+    </div>
+
+    <div class="summary-card">
+      <h4>Habits Completed</h4>
+      <div class="summary-value" id="weeklyHabits">0 / 0</div>
+    </div>
+
+    <div class="summary-card">
+      <h4>Tasks Completed</h4>
+      <div class="summary-value" id="weeklyTasks">0 / 0</div>
+    </div>
+  </div>
+</section> -->
+
+  
+
+</div>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="libs/chart.min.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

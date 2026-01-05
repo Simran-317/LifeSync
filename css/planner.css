@@ -1,0 +1,303 @@
+:root {
+    --main-blue: #1a73e8;
+    --light-blue: #f1f6ff;
+    --border-blue: #d2e3fc;
+    --text-dark: #3c4043;
+}
+
+body {
+    background-color: #eef2f7;
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.planner-container {
+    background: white;
+    width: 100%;
+    max-width: 900px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: var(--main-blue);
+    font-size: 2.8rem;
+    margin: 0;
+    line-height: 0.9;
+}
+
+.accent-text {
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+#date-picker {
+    border: none;
+    border-bottom: 2px solid var(--main-blue);
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--main-blue);
+    font-weight: bold;
+}
+
+.days-row span {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background: #eee;
+    margin-left: 4px;
+    text-align: center;
+    line-height: 32px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #999;
+}
+
+.days-row span.today {
+    background: var(--main-blue);
+    color: white;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 30px;
+}
+
+.section-header,
+.section-header-full {
+    background: var(--light-blue);
+    color: var(--main-blue);
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.row {
+    display: flex;
+    border-bottom: 1px solid #f1f1f1;
+    padding: 6px 0;
+    align-items: center;
+}
+
+.time {
+    width: 80px;
+    font-size: 0.75rem;
+    color: var(--main-blue);
+    font-weight: 600;
+}
+
+.row input {
+    border: none;
+    flex-grow: 1;
+    outline: none;
+    background: transparent;
+}
+
+/* ICONS */
+.tracker {
+    display: flex;
+    gap: 10px;
+    padding: 5px 0;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    background-color: #ccc;
+    transition: 0.2s;
+}
+
+.glass-icon {
+    mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.32,2H5.68L5.23,4H18.77M3.46,6,5.1,22H18.9L20.54,6Z"/></svg>') no-repeat center;
+}
+
+.moon-icon {
+    mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,2A10,10,0,0,0,22,12a10,10,0,0,0-10,10A10,10,0,0,1,12,2Z"/></svg>') no-repeat center;
+}
+
+.icon.active {
+    background-color: var(--main-blue);
+    transform: scale(1.1);
+}
+
+/* MEAL LOG GRID (Original style) */
+.meal-grid-layout {
+    display: flex;
+    border: 1px solid var(--border-blue);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.meal-col {
+    flex: 1;
+    border-right: 1px solid var(--border-blue);
+    padding: 10px;
+}
+
+.meal-col:last-child {
+    border-right: none;
+}
+
+.meal-title {
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #777;
+}
+
+.meal-col textarea {
+    width: 100%;
+    border: none;
+    height: 100px;
+    resize: none;
+    outline: none;
+    font-family: inherit;
+}
+
+.on-my-mind {
+    width: 100%;
+    height: 100px;
+    border: 1px solid var(--border-blue);
+    border-radius: 6px;
+    padding: 10px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+.footer-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status-msg {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.clear-btn {
+    background: #fee;
+    color: #c33;
+    border: 1px solid #fcc;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Back button styles */
+#backButton {
+    position: fixed;         /* always visible on screen */
+    bottom: 20px;               /* distance from top */
+    left: 20px;              /* distance from left */
+    padding: 10px 20px;      /* more padding for touch-friendly UI */
+    background: linear-gradient(135deg, rgb(30, 136, 229), rgb(30, 136, 229)); /* gradient background */
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;     /* rounded edges */
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;                /* space between icon and text if using emoji or icon */
+}
+
+/* Hover effect */
+#backButton:hover {
+    transform: translateY(-2px);       /* subtle lift effect */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(135deg, #00f2fe, #4facfe); /* reverse gradient */
+}
+
+/* Active / click effect */
+#backButton:active {
+    transform: translateY(1px);        /* press effect */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Optional: add a smooth font scaling on hover */
+#backButton:hover {
+    font-size: 17px;
+}
+/* ===== Navigation Bar ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: rgb(30, 136, 229); /* THEME COLOR */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+/* App title */
+.app-title {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Right side links */
+.nav-right {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-right a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.nav-right a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Push page content below navbar */
+body {
+    padding-top: 70px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .nav-right {
+        gap: 10px;
+    }
+
+    .nav-right a {
+        font-size: 14px;
+        padding: 5px 8px;
+    }
+}
